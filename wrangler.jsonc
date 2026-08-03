@@ -1,0 +1,8 @@
+{
+  // תצורת הפריסה של שוליים: אתר סטטי בלבד, ה-Worker בשם הקיים
+  "name": "shulayim",
+  "compatibility_date": "2026-08-01",
+  "assets": {
+    "directory": "./"
+  }
+}
