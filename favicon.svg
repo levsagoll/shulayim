@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="שוליים">
+  <title>שוליים</title>
+  <defs>
+    <g id="shin">
+      <path d="M12 62 H88 V79 H12 Z"/>
+      <path d="M8 21 H23 L27 67 H12 Z"/>
+      <path d="M42.5 21 H57.5 V67 H42.5 Z"/>
+      <path d="M77 21 H92 L88 67 H73 Z"/>
+    </g>
+    <clipPath id="page"><rect x="0" y="0" width="64" height="100"/></clipPath>
+    <clipPath id="margin"><rect x="64" y="0" width="36" height="100"/></clipPath>
+  </defs>
+  <rect width="100" height="100" fill="#101010"/>
+  <rect x="64" y="0" width="36" height="100" fill="#FAF9F6"/>
+  <g clip-path="url(#page)"   fill="#FAF9F6"><use href="#shin"/></g>
+  <g clip-path="url(#margin)" fill="#101010"><use href="#shin"/></g>
+</svg>
